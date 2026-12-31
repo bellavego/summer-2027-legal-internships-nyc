@@ -1,33 +1,31 @@
 # Summer 2027 Legal Internships in New York City
 
-Summer 2027 internships and summer associate programs for law students in New York City: law firms, public interest groups, government offices, courts and companies. Read each posting for the class year it takes.
+Summer 2027 internships and summer associate programs for law students in New York City: law firms, public interest groups, government offices, courts and companies.
 
-**39 jobs free to read in full.** Click a title, then Apply on its page opens the original posting (with a free account: one click with Google, no card). Updated December 31, 2026, once a day. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-search).
+**39 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-search).
 
-**Get the ones that fit you by email, free.** [Make a free account](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-account) with Google and say what you want: the work, the city, your class year. We email you new jobs that fit, and you can open every job here up to 3 days early. No card.
-
-Jump to: [More closing dates](#more-closing-dates)
+**[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-account).** Free account with Google, no card. You need it to apply.
 
 **Closing in the next 14 days (5 jobs)**
 
 - **Jan 4** · [Summer 2027 Democracy Legal Internship - NYC and DC](https://www.bellavego.com/jobs/brennan-center-for-justice-summer-2027-democracy-legal-internship-nyc-and-dc-6e37def?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · Brennan Center for Justice · New York, NY +1 · [2 more at Brennan Center for Justice](https://www.bellavego.com/firms/brennan-center-for-justice/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.closing-more)
 - **Jan 5** · [Summer 2027 Law Student Summer Internship](https://www.bellavego.com/jobs/new-york-civil-liberties-union-summer-2027-law-student-summer-internship-98d16af?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · New York Civil Liberties Union · New York, NY
-- **Jan 8** · [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · Kostelanetz · New York, NY
+- **Jan 8** · [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · Kostelanetz · New York, NY · $80K yearly rate
 - [More closing dates](#more-closing-dates)
 
 **Newest free jobs**
 
 - [2027 Summer Public Service Fellowship](https://www.bellavego.com/jobs/new-york-state-attorney-general-2027-summer-public-service-fellowship-e5e2c0c?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · New York State Attorney General · New York, NY +1 · posted Dec 26
-- [2027 Summer Honors Internship Program](https://www.bellavego.com/jobs/new-york-city-law-department-2027-summer-honors-internship-program-8905b57?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · New York City Law Department · New York, NY · posted Dec 26
+- [2027 Summer Honors Internship Program](https://www.bellavego.com/jobs/new-york-city-law-department-2027-summer-honors-internship-program-8905b57?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · New York City Law Department · New York, NY · $39K yearly rate · posted Dec 26
 - [Law Student Intern - Summer 2027](https://www.bellavego.com/jobs/lambda-legal-law-student-intern-summer-2027-4d9cca6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · Lambda Legal · New York, NY · posted Dec 24
-- [2027 Global Investments (NY) Legal Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-ny-legal-intern-c2b2497?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · Aflac · New York, NY · posted Dec 11
+- [2027 Global Investments (NY) Legal Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-ny-legal-intern-c2b2497?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · Aflac · New York, NY · $42K-$62K yearly rate · posted Dec 11
 - [U.S. Summer Program - Real Estate Candidates (JD Year 2029)](https://www.bellavego.com/jobs/dla-piper-u-s-summer-program-real-estate-candidates-jd-year-2029-b8be805?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · DLA Piper · New York, NY +4 · posted Dec 11
-
-**Every job on this list is free today.** With a free account you see the next ones up to 3 days before they open here: [see today's roles](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-new). Sign in with Google, no card.
 
 **Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
+
+Read each posting for the class year it takes.
 
 **39 open postings from 25 employers on our board**.
 
@@ -35,7 +33,7 @@ Jump to: [More closing dates](#more-closing-dates)
 
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20). If this list helps, star it so you can find it again.
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## More closing dates
 
@@ -124,4 +122,4 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
-Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.footer), a job board for finance, law and real estate. Star this list to find it again. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-legal-internships-nyc/issues/new).
+Maintained by [BellAveGo](https://www.bellavego.com?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.footer), a job board for finance, law and real estate. Wrong tag or a closed role? [Tell us in an issue](https://github.com/bellavego/summer-2027-legal-internships-nyc/issues/new).
