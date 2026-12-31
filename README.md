@@ -111,6 +111,7 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Finance Internships and Law Internships](../../../summer-2027-internships-finance-law)
 - [Summer 2027 Legal Internships](../../../summer-2027-legal-internships)
 - [Summer 2027 Legal Internships in California](../../../summer-2027-legal-internships-california)
+- [Summer 2027 Legal Internships in Washington, DC](../../../summer-2027-legal-internships-dc)
 - [Summer 2027 Investment Banking Internships](../../../summer-2027-investment-banking-internships)
 - [Summer 2027 Real Estate Internships](../../../summer-2027-real-estate-internships)
 - [Summer 2027 Private Equity, Hedge Fund and Asset Management Internships](../../../summer-2027-private-equity-internships)
@@ -118,8 +119,7 @@ Membership adds the newest roles, 3 days before they are free here, and up to tw
 - [Summer 2027 Finance Internships in California](../../../summer-2027-finance-internships-california)
 - [Summer 2027 Finance Internships in Texas](../../../summer-2027-finance-internships-texas)
 - [Summer 2027 Finance Internships in Chicago](../../../summer-2027-finance-internships-chicago)
-- [Summer 2027 Asset Management and Equity Research Internships](../../../summer-2027-asset-management-internships)
-- [Summer 2027 Sales and Trading and Hedge Fund Internships](../../../summer-2027-sales-and-trading-internships)
+- [Summer 2027 Finance Internships in Florida](../../../summer-2027-finance-internships-florida)
 - [All lists](https://github.com/bellavego?tab=repositories)
 
 ---
