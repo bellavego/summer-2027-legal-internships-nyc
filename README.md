@@ -2,16 +2,9 @@
 
 Summer 2027 internships and summer associate programs for law students in New York City: law firms, public interest groups, government offices, courts and companies.
 
-**39 jobs free to read.** Updated December 31, 2026, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-search).
+**39 jobs free to read.** Updated January 1, 2027, once a day from employers' own career sites. [Search and filter](https://www.bellavego.com/summer-2027-legal-internships?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-search).
 
 **[Get new roles that fit you by email](https://www.bellavego.com/sign-up?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-account).** Free account with Google, no card. You need it to apply.
-
-**Closing in the next 14 days (5 jobs)**
-
-- **Jan 4** · [Summer 2027 Democracy Legal Internship - NYC and DC](https://www.bellavego.com/jobs/brennan-center-for-justice-summer-2027-democracy-legal-internship-nyc-and-dc-6e37def?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · Brennan Center for Justice · New York, NY +1 · [2 more at Brennan Center for Justice](https://www.bellavego.com/firms/brennan-center-for-justice/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.closing-more)
-- **Jan 5** · [Summer 2027 Law Student Summer Internship](https://www.bellavego.com/jobs/new-york-civil-liberties-union-summer-2027-law-student-summer-internship-98d16af?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · New York Civil Liberties Union · New York, NY
-- **Jan 8** · [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · Kostelanetz · New York, NY · $80K yearly rate
-- [More closing dates](#more-closing-dates)
 
 **Newest free jobs**
 
@@ -20,6 +13,13 @@ Summer 2027 internships and summer associate programs for law students in New Yo
 - [Law Student Intern - Summer 2027](https://www.bellavego.com/jobs/lambda-legal-law-student-intern-summer-2027-4d9cca6?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · Lambda Legal · New York, NY · posted Dec 24
 - [2027 Global Investments (NY) Legal Intern](https://www.bellavego.com/jobs/aflac-2027-global-investments-ny-legal-intern-c2b2497?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · Aflac · New York, NY · $42K-$62K yearly rate · posted Dec 11
 - [U.S. Summer Program - Real Estate Candidates (JD Year 2029)](https://www.bellavego.com/jobs/dla-piper-u-s-summer-program-real-estate-candidates-jd-year-2029-b8be805?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-free) · DLA Piper · New York, NY +4 · posted Dec 11
+
+**Closing in the next 7 days (5 jobs)**
+
+- **Jan 4** · [Summer 2027 Democracy Legal Internship - NYC and DC](https://www.bellavego.com/jobs/brennan-center-for-justice-summer-2027-democracy-legal-internship-nyc-and-dc-6e37def?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · Brennan Center for Justice · New York, NY +1 · [2 more at Brennan Center for Justice](https://www.bellavego.com/firms/brennan-center-for-justice/2027-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.closing-more)
+- **Jan 5** · [Summer 2027 Law Student Summer Internship](https://www.bellavego.com/jobs/new-york-civil-liberties-union-summer-2027-law-student-summer-internship-98d16af?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · New York Civil Liberties Union · New York, NY
+- **Jan 8** · [Spelman Pre-Law Paralegal Internship (Summer 2027)](https://www.bellavego.com/jobs/kostelanetz-spelman-pre-law-paralegal-internship-summer-2027-a98b7ce?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.top-closing) · Kostelanetz · New York, NY · $80K yearly rate
+- [More closing dates](#more-closing-dates)
 
 **Closest lists:** [Summer 2027 Legal Internships](https://github.com/bellavego/summer-2027-legal-internships) · [1L Summer Associate Programs and 1L Internships, Summer 2027](https://github.com/bellavego/1l-summer-associate-2027) · [Summer Associate Programs 2027 and 2028 for 1Ls and 2Ls](https://github.com/bellavego/law-summer-associate-2027)
 
