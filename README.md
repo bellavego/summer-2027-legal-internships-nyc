@@ -25,15 +25,9 @@ Summer 2027 internships and summer associate programs for law students in New Yo
 
 **Want more than this list?** [Every summer 2027 finance and law internship on our board](https://github.com/bellavego/summer-2027-internships-finance-law).
 
-Read each posting for the class year it takes.
-
-**39 open postings from 25 employers on our board**.
-
-**Employers with the most open roles:** ACLU (7), DLA Piper (5), Brennan Center for Justice (3), Morrison Foerster (3). 12 postings state pay and 12 state a closing date.
-
 **Other lists.** Finance: [Summer 2027 internships](https://github.com/bellavego/summer-2027-internships-finance-law), [Summer 2028 internships](https://github.com/bellavego/summer-2028-finance-internships), [First jobs](https://github.com/bellavego/finance-new-grad-2027). Real estate: [Summer 2027 internships](https://github.com/bellavego/summer-2027-real-estate-internships), [Internships and first jobs](https://github.com/bellavego/real-estate-internships-entry-level).
 
-**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
+Read each posting for the class year it takes.
 
 ## More closing dates
 
@@ -90,6 +84,14 @@ Dates are the ones employers state in their own postings; most state none. [All 
 | [ACLU](https://www.bellavego.com/firms/aclu/1l-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.firm) | [Summer 2027 Legal Intern, SCOTUS Docket](https://www.bellavego.com/jobs/aclu-summer-2027-legal-intern-scotus-docket-56cb5ef?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.role) | New York, NY +1 | 1L |  | Sep 30 | [Apply](https://www.bellavego.com/jobs/aclu-summer-2027-legal-intern-scotus-docket-56cb5ef?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.apply) |
 | [ACLU](https://www.bellavego.com/firms/aclu/1l-summer?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.firm) | [Summer 2027 Legal Intern, Voting Rights Project](https://www.bellavego.com/jobs/aclu-summer-2027-legal-intern-voting-rights-project-d8bddd4?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.role) | New York, NY +1 | 1L |  | Sep 30 | [Apply](https://www.bellavego.com/jobs/aclu-summer-2027-legal-intern-voting-rights-project-d8bddd4?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.apply) |
 | US District Court, Southern District of New York | [Summer 2027 Judicial Intern, Judge Abrams](https://www.bellavego.com/jobs/us-district-court-southern-district-of-n-summer-2027-judicial-intern-judge-abrams-823ca14?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.role) | New York, NY | Summer 2027 |  | Sep 18 | [Apply](https://www.bellavego.com/jobs/us-district-court-southern-district-of-n-summer-2027-judicial-intern-judge-abrams-823ca14?utm_source=github&utm_medium=list&utm_campaign=summer-2027-legal-internships-nyc&utm_content=summer-2027-legal-internships-nyc.apply) |
+
+## This list in numbers
+
+**39 open postings from 25 employers on our board**.
+
+**Employers with the most open roles:** ACLU (7), DLA Piper (5), Brennan Center for Justice (3), Morrison Foerster (3). 12 postings state pay and 12 state a closing date.
+
+**Know a role that is missing, or one that has closed?** [Tell us here](https://github.com/bellavego/summer-2027-legal-internships-nyc/issues/new?title=Missing%20or%20closed%20role&body=Link%20to%20the%20posting%3A%20).
 
 ## How to read this list
 
